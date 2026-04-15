@@ -1,0 +1,3 @@
+力驱动器
+和general完全一样没有额外参数
+ctrlrange范围为力
